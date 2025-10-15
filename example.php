@@ -192,8 +192,8 @@ try {
     // ------------------------------------------------------------------
     echo "8. Listing recent missions...\n";
     $missionsList = $api->post('/missions', [
-        'limit' => 5,
-        'offset' => 0,
+        'limit_start' => 0,
+        'limit_end' => 50,
     ]);
 
     if ($missionsList->isSuccess()) {

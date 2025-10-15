@@ -23,7 +23,7 @@ Or download the zip and manually add the files to your project.
 
 ## Requirements
 
-- PHP >= 7.4
+- PHP >= 7.1
 - cURL extension
 - JSON extension
 
@@ -87,19 +87,19 @@ $response = $api->post('/missions/create', [
 ]);
 
 // GET request
-$response = $api->get('/missions/list', [
-    'limit' => 10,
-    'offset' => 0
-]);
+$response = $api->post('/missions', [
+        'limit_start' => 0,
+        'limit_end' => 50,
+    ]);
 
 // PUT request
-$response = $api->put('/missions/update', [
+$response = $api->post('/missions/update', [
     'ref' => 'MISSION-REF',
     'address_end_comment' => 'Updated comment'
 ]);
 
 // DELETE request
-$response = $api->delete('/missions/delete', [
+$response = $api->post('/missions/delete', [
     'ref' => 'MISSION-REF'
 ]);
 ```
