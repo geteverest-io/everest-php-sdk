@@ -1,0 +1,28 @@
+{
+    "name": "everest/api-client",
+    "description": "Simple PHP client for Everest Logistics API",
+    "type": "library",
+    "keywords": ["everest", "api", "logistics", "delivery"],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Everest",
+            "email": "contact@everst.io"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Everest\\Api\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Everest\\Api\\Tests\\": "tests/"
+        }
+    }
+}
